@@ -4,9 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ذاكرة الثورة السورية</title>
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#083a22">
-<link rel="icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@600;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#083a22;--sf:#0e4a2c;--tx:#f3f8f1;--mu:#b5d0bc;--gr:#5fd08f;--rd:#e23a41;--ln:#1f7048;--on:#04210f;--lnd:#14573a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -136,6 +133,7 @@ footer{text-align:center;padding:20px;font-size:12px}
 <footer class="mu">ذاكرة الثورة السورية</footer>
 
 <script>
+try{localStorage.setItem("ovd","1")}catch(e){}
 const $=s=>document.querySelector(s);
 const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const rnd=n=>Math.floor(Math.random()*n),shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
@@ -317,7 +315,6 @@ const sg=h("div");["متى سقط نظام الأسد؟","ماذا حدث في �
 (()=>{let seen=0;try{seen=localStorage.getItem("ovd")}catch(e){}if(seen)return;const o=$("#ov");o.hidden=false;
  const done=()=>{o.hidden=true;try{localStorage.setItem("ovd","1")}catch(e){}};
  $("#ovok").onclick=()=>{done();location.hash="ai";$("#imgf").click()};$("#ovno").onclick=done})();
-if("serviceWorker" in navigator)addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})});
 </script>
 </body>
 </html>
