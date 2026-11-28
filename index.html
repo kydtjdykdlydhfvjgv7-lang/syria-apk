@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ذاكرة الثورة السورية</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#083a22">
+<link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@600;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#083a22;--sf:#0e4a2c;--tx:#f3f8f1;--mu:#b5d0bc;--gr:#5fd08f;--rd:#e23a41;--ln:#1f7048;--on:#04210f;--lnd:#14573a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:Cairo,system-ui,sans-serif;line-height:1.7}
+h1,h2,.k{font-family:"Reem Kufi",Cairo,sans-serif;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:8px 10px;border-bottom:1px solid var(--ln)}
+nav button{flex:none;border:1px solid var(--ln);background:var(--sf);color:var(--tx);font:600 15px Cairo,sans-serif;padding:6px 14px;border-radius:20px;cursor:pointer}
+nav button[aria-current=true]{background:var(--gr);color:var(--on);border-color:var(--gr)}
+main{max-width:640px;margin:0 auto;padding:14px}
+section{display:none}section.on{display:block}
+.hero{color:#fff;text-align:center;border-radius:20px;overflow:hidden;padding:26px 12px 0;
+background:linear-gradient(160deg,#0a4a2c,#12804b),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 4l6 13 13-6-6 13 13 6-13 6 6 13-13-6-6 13-6-13-13 6 6-13-13-6 13-6-6-13 13 6z' fill='none' stroke='%23fff' stroke-opacity='.13' stroke-width='1.2'/%3E%3C/svg%3E");background-blend-mode:normal}
+.hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 4l6 13 13-6-6 13 13 6-13 6 6 13-13-6-6 13-6-13-13 6 6-13-13-6 13-6-6-13 13 6z' fill='none' stroke='%23fff' stroke-opacity='.13' stroke-width='1.2'/%3E%3C/svg%3E"),linear-gradient(160deg,#0a4a2c,#12804b)}
+.stars{color:#ff5a5f;letter-spacing:10px;font-size:22px}
+.big{font:700 84px/1 "Reem Kufi",sans-serif;margin:4px 0}
+.flag{display:flex;height:9px;margin-top:20px}.flag i{flex:1}
+.chip{display:inline-block;background:rgba(255,255,255,.16);border-radius:20px;padding:2px 14px;font-size:14px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.tile{border:1px solid var(--ln);background:var(--sf);color:var(--tx);border-radius:16px;padding:14px 6px;font:700 16px Cairo,sans-serif;cursor:pointer;border-bottom:4px solid var(--gr)}
+.tile span{display:block;font-size:30px;line-height:1.3}
+.mu{color:var(--mu);font-size:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:14px;margin:12px 0}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0;white-space:pre-wrap}
+#time h2{color:#ffd23f;text-align:center;font-size:26px;margin:4px 0}
+.orn{display:flex;align-items:center;gap:10px;color:#e0b94f;margin:10px 0}.orn i{flex:1;height:2px;background:linear-gradient(90deg,transparent,#e0b94f,transparent)}.orn b{font-size:14px;letter-spacing:4px}
+.tl2{position:relative;margin:18px 0;padding-inline-start:34px}
+.tl2::before{content:"";position:absolute;inset-block:0;inset-inline-start:12px;width:4px;background:repeating-linear-gradient(#e0b94f 0 10px,#111 10px 14px,#e23a41 14px 24px,#fff 24px 28px)}
+.ev{--c:#e0b94f;--b:#111;--t:#f3f8f1;--yt:#111;position:relative;margin:0 0 18px;padding:12px 14px;border:2px solid var(--c);border-radius:6px 18px 6px 18px;background:var(--b);color:var(--t)}
+.ev:nth-child(4n+2){--c:#e23a41;--b:#fff8e8;--t:#1b1b1b;--yt:#fff}
+.ev:nth-child(4n+3){--c:#ffd23f;--b:#1a1a1a}
+.ev:nth-child(4n){--c:#111;--b:#f6f1e1;--t:#1b1b1b;--yt:#ffd23f}
+.ev::before{content:"";position:absolute;inset-inline-start:-28px;top:16px;width:14px;height:14px;background:var(--c);border:2px solid #fff;transform:rotate(45deg)}
+.ev::after{content:"✦";position:absolute;inset-inline-end:10px;top:2px;color:var(--c);font-size:13px}
+.ev .y{display:inline-block;background:var(--c);color:var(--yt);font:700 16px "Reem Kufi",sans-serif;padding:0 14px;border-radius:12px}
+.ev h3{margin:2px 0;font-size:18px}.ev p{margin:0;font-size:15px}
+.fd{background:#111;border:2px solid #e0b94f;border-radius:6px 18px 6px 18px;margin:10px 0;overflow:hidden;color:#f3f8f1}
+.sw{padding:6px 14px;font:700 18px "Reem Kufi",sans-serif}.fd p{margin:0;padding:10px 14px}
+
+svg{width:100%;height:auto;display:block}
+.o{fill:var(--lnd);stroke:var(--gr);stroke-width:1.8;stroke-linejoin:round}
+.rv{fill:none;stroke:#3b8fd6;stroke-width:1.4;stroke-dasharray:3 2}
+.d{fill:var(--rd);cursor:pointer;stroke:var(--sf);stroke-width:1.5}.d.z{fill:#8a968f}
+.lb{font:600 8px Cairo,sans-serif;fill:var(--tx)}
+.opt,.btn{display:block;width:100%;text-align:start;margin:8px 0;padding:11px 14px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);border-radius:12px;font:600 15px Cairo,sans-serif;cursor:pointer}
+.btn{background:var(--gr);color:var(--on);text-align:center;border-color:var(--gr);width:auto;display:inline-block}
+.ok{background:#1d8f55;color:#fff}.no{background:var(--rd);color:#fff}
+textarea,input{width:100%;font:15px Cairo,sans-serif;padding:10px;border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--tx);margin:6px 0}
+.msg{padding:10px 14px;border-radius:14px;margin:8px 0;white-space:pre-wrap}
+.me{background:var(--gr);color:var(--on)}.ai{background:var(--sf);border:1px solid var(--ln)}
+.sg{display:inline-block;margin:3px;padding:4px 12px;border:1px dashed var(--gr);color:var(--gr);background:none;border-radius:16px;font:600 13px Cairo,sans-serif;cursor:pointer}
+.x{float:left;background:none;border:0;color:var(--mu);cursor:pointer;font-size:18px}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 4l6 13 13-6-6 13 13 6-13 6 6 13-13-6-6 13-6-13-13 6 6-13-13-6 13-6-6-13 13 6z' fill='none' stroke='%23fff' stroke-opacity='.05'/%3E%3C/svg%3E")}
+.hero svg{max-width:300px;margin:0 auto 8px}
+#flag h2{color:#ffd23f;text-align:center;font-size:26px;margin:4px 0}#fsv{max-width:440px;margin:10px auto}
+#ai.on{display:flex;flex-direction:column;height:calc(100dvh - 130px);min-height:380px}
+.ah{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#chat{flex:1;overflow-y:auto;padding:4px 0}
+.bar{display:flex;gap:6px;align-items:flex-end;padding-top:8px}
+.bar textarea{margin:0;flex:1;resize:none;max-height:110px}.bar .btn{margin:0;padding:10px 16px}
+.ic{border:1px solid var(--ln);background:var(--sf);border-radius:12px;font-size:20px;padding:6px 10px;cursor:pointer}
+#pv img{max-height:70px;border-radius:8px}
+.msg img{max-width:100%;max-height:200px;border-radius:10px;display:block;margin-bottom:6px}
+#ov{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;padding:20px}#ov[hidden]{display:none}#ov .card{max-width:420px;text-align:center;border:2px solid #e0b94f}
+footer{text-align:center;padding:20px;font-size:12px}
+</style>
+</head>
+<body>
+<div id="ov" role="dialog" aria-modal="true" aria-labelledby="ovt" hidden><div class="card"><div style="font-size:44px">🖼️</div><h2 id="ovt">السماح بالوصول إلى الصور</h2><p>لتشارك صورك مع مساعد سوريا (أثر، علم، وثيقة...)، يحتاج التطبيق إذنك لفتح معرض الصور في جهازك. لا تُرسل أي صورة إلا حين تختارها وتضغط إرسال.</p><button class="btn" id="ovok">السماح واختيار صورة</button> <button class="opt" id="ovno" style="text-align:center">لاحقاً</button></div></div>
+<nav id="nav"></nav>
+<main>
+
+<section id="home">
+ <div class="hero"><svg viewBox="0 0 300 210" role="img" aria-label="علم سوريا بإطار مزخرف">
+<defs><g id="o8"><rect x="-6" y="-6" width="12" height="12"/><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g>
+<polygon id="st" points="0,-12 2.7,-3.7 11.4,-3.7 4.4,1.4 7.1,9.7 0,4.6 -7.1,9.7 -4.4,1.4 -11.4,-3.7 -2.7,-3.7"/></defs>
+<rect x="4" y="4" width="292" height="202" rx="18" fill="none" stroke="#e0b94f" stroke-width="3"/>
+<rect x="12" y="12" width="276" height="186" rx="12" fill="none" stroke="#e0b94f" stroke-dasharray="2 3"/>
+<g fill="#e0b94f"><use href="#o8" x="12" y="12"/><use href="#o8" x="288" y="12"/><use href="#o8" x="12" y="198"/><use href="#o8" x="288" y="198"/><use href="#o8" x="150" y="4"/><use href="#o8" x="150" y="206"/><use href="#o8" x="62" y="29" transform="translate(0 0)"/><use href="#o8" x="238" y="29"/><use href="#o8" x="62" y="185"/><use href="#o8" x="238" y="185"/></g>
+<g font-family="Aref Ruqaa,serif" text-anchor="middle"><text x="150" y="36" font-size="20" fill="#e0b94f">ثورة الكرامة</text><text x="150" y="192" font-size="20" fill="#e0b94f">ستبقى سوريا حرّة</text></g>
+<rect x="50" y="46" width="200" height="40" fill="#0f6b3f"/><rect x="50" y="86" width="200" height="40" fill="#fff"/><rect x="50" y="126" width="200" height="40" fill="#111"/>
+<g font-family="Aref Ruqaa,serif" text-anchor="middle" font-size="22" font-weight="700"><text x="150" y="73" fill="#fff">حرية</text><text x="150" y="153" fill="#e0b94f">كرامة</text></g>
+<g fill="#d62027"><use href="#st" transform="translate(100 106) scale(1.05)"/><use href="#st" transform="translate(150 106) scale(1.05)"/><use href="#st" transform="translate(200 106) scale(1.05)"/></g>
+<g fill="#0f6b3f"><use href="#o8" transform="translate(125 106) scale(.5)"/><use href="#o8" transform="translate(175 106) scale(.5)"/></g>
+</svg>
+  <h1 id="ann">ذكرى التحرير</h1>
+  <div class="big" id="cd">0</div><div id="cdl"></div>
+  <div class="chip stat"></div>
+  <div class="flag"><i style="background:#0f6b3f"></i><i style="background:#fff"></i><i style="background:#111"></i></div></div>
+ <div class="grid" id="tiles"></div>
+ <div class="card"><h3>في مثل هذا اليوم</h3><p id="today"></p></div>
+ <button class="btn" id="dq">🌟 سؤال اليوم</button>
+</section>
+
+<section id="map">
+ <h2>خريطة الأحداث</h2><p class="mu">حدود سوريا الجغرافية الفعلية، مرسومة كخريطة. النقاط الحمراء فيها أحداث، والخط المتقطع نهر الفرات.</p>
+ <svg id="svg" viewBox="0 0 300 275" role="img" aria-label="خريطة سوريا"></svg>
+ <div id="mapout"></div>
+</section>
+
+<section id="time"><div class="orn"><i></i><b>✦</b><i></i></div><h2>الخط الزمني</h2><div class="orn"><i></i><b>✦ ✦ ✦</b><i></i></div><div class="tl2" id="tl"></div></section>
+
+<section id="flag"><h2>العلم السوري</h2><svg id="fsv" viewBox="0 0 300 180" role="img" aria-label="علم سوريا مع أسهم تشير إلى ألوانه"></svg><div id="fi"></div></section>
+
+<section id="play"><h2>ألعاب وتحديات</h2><div class="chip stat" style="background:var(--lnd);color:var(--tx)"></div><div id="pl"></div></section>
+
+<section id="mem">
+ <h2>أرشيف الذاكرة</h2>
+ <p class="mu">اكتب قصة أو شهادة أو ذكرى. تُحفظ على جهازك فقط.</p>
+ <input id="mn" placeholder="الاسم (اختياري)" maxlength="40">
+ <textarea id="mt" rows="4" placeholder="قصتك..." maxlength="800"></textarea>
+ <button class="btn" id="ms">احفظ</button>
+ <div id="ml"></div>
+</section>
+
+<section id="kids"><h2>للصغار</h2><div id="kd"></div></section>
+
+<section id="ai">
+ <div class="ah"><h2>مساعد سوريا</h2><span class="mu" id="amode">جارٍ التحقق...</span></div>
+ <div id="chat"></div>
+ <div id="pv"></div>
+ <div class="bar"><button class="ic" id="at" aria-label="أرفق صورة" style="display:none">📎</button><input type="file" id="imgf" accept="image/*" hidden><textarea id="q" rows="1" placeholder="اسأل عن أي شيء في سوريا..."></textarea><button class="btn" id="go">إرسال</button></div>
+</section>
+
+</main>
+<footer class="mu">ذاكرة الثورة السورية</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const rnd=n=>Math.floor(Math.random()*n),shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const TABS=[["home","الرئيسية"],["map","الخريطة"],["time","الخط الزمني"],["flag","العلم"],["play","ألعاب"],["mem","الذاكرة"],["kids","للصغار"],["ai","المساعد"]];
+// [سنة, شهر, يوم, عنوان, نص, مدينة]
+const EV=[
+[2011,3,18,"جمعة الكرامة في درعا","خرجت مظاهرات تطالب بالحرية والكرامة، وكانت درعا شرارة الانتشار إلى باقي المدن.","درعا"],
+[2011,7,29,"تأسيس الجيش السوري الحر","أعلن ضباط منشقون تشكيل الجيش السوري الحر.",""],
+[2012,7,19,"معركة حلب","بدأت المعارك للسيطرة على أحياء حلب.","حلب"],
+[2013,8,21,"هجوم الغوطة الكيماوي","قُصفت الغوطة قرب دمشق بأسلحة كيماوية وسقط مئات الضحايا.","دمشق"],
+[2014,6,29,"إعلان تنظيم داعش “الخلافة”","اتخذ التنظيم الرقة مركزاً له وسيطر على مناطق واسعة.","الرقة"],
+[2015,9,30,"التدخل العسكري الروسي","بدأت روسيا غاراتها دعماً للنظام.",""],
+[2016,12,22,"سقوط شرق حلب","انتهى إجلاء المدنيين والمقاتلين من شرق حلب بعد حصار وقصف.","حلب"],
+[2020,3,5,"وقف إطلاق النار في إدلب","اتفاق أوقف الحملة العسكرية على إدلب وجمّد خطوط القتال.","إدلب"],
+[2024,11,27,"انطلاق “ردع العدوان”","بدأت فصائل المعارضة عملية عسكرية مفاجئة من ريف إدلب.","إدلب"],
+[2024,11,29,"دخول حلب","دخلت القوات المعارضة حلب في أيام قليلة.","حلب"],
+[2024,12,5,"تحرير حماة","سيطرت القوات المعارضة على مدينة حماة.","حماة"],
+[2024,12,7,"تحرير حمص","دخلت القوات حمص، وتحركت مناطق الجنوب كذلك.","حمص"],
+[2024,12,8,"يوم التحرير","سقط نظام بشار الأسد ودخلت القوات دمشق، وبدأت مرحلة جديدة في تاريخ سوريا.","دمشق"],
+[2025,1,29,"رئيس للمرحلة الانتقالية","أُعلن أحمد الشرع رئيساً للمرحلة الانتقالية.","دمشق"]];
+const key=e=>e[0]*1e4+e[1]*100+e[2];
+const CITY={"درعا":[36.10,32.62],"دمشق":[36.29,33.51],"حمص":[36.72,34.73],"حماة":[36.75,35.13],"حلب":[37.16,36.20],"إدلب":[36.63,35.93],"الرقة":[39.01,35.95],"اللاذقية":[35.78,35.52],"طرطوس":[35.89,34.89],"دير الزور":[40.14,35.34],"الحسكة":[40.75,36.50],"السويداء":[36.57,32.71]};
+const OUT="42.36,37.11 42.37,37.06 41.84,36.60 41.40,36.53 41.29,36.36 41.25,36.05 41.36,35.88 41.38,35.63 41.28,35.50 41.25,35.34 41.22,35.25 41.21,35.11 41.22,34.92 41.22,34.78 41.10,34.61 41.00,34.42 40.66,34.26 40.20,34.04 40.00,33.95 39.58,33.75 39.39,33.66 38.96,33.46 38.81,33.38 38.53,33.24 38.32,33.13 37.96,32.94 37.62,32.76 37.50,32.69 37.15,32.50 36.87,32.34 36.84,32.31 36.72,32.34 36.52,32.36 36.40,32.38 36.35,32.43 36.20,32.53 36.13,32.53 36.08,32.54 36.03,32.61 36.00,32.66 35.93,32.72 35.79,32.74 35.69,32.71 35.65,32.69 35.65,32.73 35.66,32.76 35.64,32.82 35.64,32.86 35.61,32.89 35.63,32.94 35.64,33.05 35.65,33.12 35.67,33.21 35.68,33.24 35.63,33.25 35.63,33.28 35.76,33.34 35.81,33.37 35.85,33.42 35.93,33.47 36.03,33.55 36.06,33.59 35.97,33.64 35.94,33.64 35.97,33.72 36.02,33.77 36.07,33.83 36.24,33.86 36.35,33.83 36.39,33.85 36.33,33.88 36.28,33.91 36.33,33.97 36.40,34.03 36.52,34.11 36.62,34.20 36.55,34.34 36.53,34.43 36.43,34.50 36.35,34.50 36.40,34.55 36.46,34.60 36.46,34.63 36.30,34.64 36.12,34.64 36.03,34.63 35.97,34.65 35.93,34.74 35.88,34.87 35.88,34.99 35.89,35.10 35.96,35.20 35.93,35.26 35.92,35.42 35.77,35.50 35.73,35.58 35.78,35.64 35.84,35.74 35.88,35.86 35.92,35.93 36.02,35.90 36.13,35.85 36.16,35.82 36.18,35.86 36.19,35.91 36.22,35.96 36.30,35.97 36.37,36.00 36.38,36.10 36.37,36.18 36.39,36.21 36.51,36.23 36.62,36.22 36.68,36.23 36.69,36.29 36.58,36.40 36.55,36.49 36.59,36.62 36.66,36.82 36.70,36.83 36.93,36.78 37.04,36.72 37.13,36.66 37.27,36.66 37.37,36.66 37.53,36.68 37.67,36.74 37.78,36.75 37.89,36.78 37.99,36.82 38.06,36.85 38.18,36.91 38.39,36.90 38.54,36.84 38.63,36.77 38.72,36.70 38.92,36.70 39.04,36.71 39.13,36.68 39.22,36.67 39.31,36.68 39.59,36.72 39.82,36.75 40.01,36.81 40.21,36.90 40.28,36.93 40.45,37.02 40.63,37.07 40.77,37.12 40.93,37.13 41.12,37.10 41.22,37.07 41.45,37.08 41.55,37.09 41.84,37.13 42.06,37.19 42.15,37.26 42.22,37.29 42.35,37.23".split(" ").map(p=>p.split(",").map(Number));
+const RIV=[[38.0,36.82],[38.15,36.45],[38.3,36.1],[38.55,35.85],[39.0,35.95],[39.5,35.65],[40.14,35.34],[40.45,35.02],[40.93,34.45]];
+const P=(lo,la)=>[(lo-35.5)*41+10,(37.4-la)*50+10];
+const pts=a=>a.map(p=>P(...p).join(",")).join(" ");
+
+// الحالة: نقاط وتتابع الأيام
+let S={xp:0,st:0,last:""};try{Object.assign(S,JSON.parse(localStorage.getItem("s")||"{}"))}catch(e){}
+const saveS=()=>{try{localStorage.setItem("s",JSON.stringify(S))}catch(e){}};
+(()=>{const t=new Date().toDateString(),y=new Date(Date.now()-864e5).toDateString();if(S.last!==t){S.st=S.last===y?S.st+1:1;S.last=t;saveS()}})();
+const lvl=()=>S.xp<50?"مبتدئ":S.xp<150?"مطّلع":S.xp<300?"راوي":"حارس الذاكرة";
+const stat=()=>document.querySelectorAll(".stat").forEach(e=>e.textContent="🔥 "+S.st+" يوم متتالي  ⭐ "+S.xp+"  "+lvl());
+
+// التنقل
+const nav=$("#nav");
+TABS.forEach(([id,t])=>{const b=h("button","",t);b.dataset.id=id;b.onclick=()=>{location.hash=id};nav.append(b)});
+function show(){let id=location.hash.slice(1);if(!TABS.some(t=>t[0]===id))id="home";
+ document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===id));
+ nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-current",b.dataset.id===id));scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+
+// الرئيسية
+[["map","🗺️","الخريطة"],["time","📜","الخط الزمني"],["flag","🚩","العلم"],["play","🎮","ألعاب"],["mem","📖","الذاكرة"],["kids","🧒","للصغار"],["ai","💬","المساعد"]]
+.forEach(([id,i,t])=>{const b=h("button","tile");b.append(h("span","",i),t);b.onclick=()=>{location.hash=id};$("#tiles").append(b)});
+(()=>{const n=new Date(),y=n.getFullYear();let t=new Date(y,11,8);
+ const same=n.getMonth()===11&&n.getDate()===8;if(!same&&n>t)t=new Date(y+1,11,8);
+ $("#ann").textContent="الذكرى "+(t.getFullYear()-2024)+" لتحرير سوريا";
+ $("#cd").textContent=same?"اليوم":Math.ceil((t-n)/864e5);$("#cdl").textContent=same?"كل عام وسوريا حرّة":"يوم على 8 كانون الأول";
+ const m=n.getMonth()+1,d=n.getDate(),e=EV.filter(x=>x[1]===m&&x[2]===d);
+ $("#today").textContent=e.length?e.map(x=>x[3]+" ("+x[0]+"): "+x[4]).join("\n"):"لا حدث مسجل اليوم. من أبرز الأحداث: "+EV[12][3]+" ("+EV[12][0]+"): "+EV[12][4]})();
+$("#dq").onclick=()=>{location.hash="play";start("daily")};
+
+// الخريطة
+(()=>{const s=$("#svg"),N="http://www.w3.org/2000/svg";
+ const mk=(n,a)=>{const e=document.createElementNS(N,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+ s.append(mk("polygon",{class:"o",points:pts(OUT)}),mk("polyline",{class:"rv",points:pts(RIV)}));
+ [["تركيا",38.5,37.33],["العراق",41.9,34.3],["الأردن",37.5,32.12]].forEach(([n,lo,la])=>{const [x,y]=P(lo,la),t=mk("text",{class:"lb",x:x,y:y,"text-anchor":"middle",opacity:.6});t.textContent=n;s.append(t)});
+ for(const c in CITY){const [x,y]=P(...CITY[c]),ev=EV.filter(e=>e[5]===c);
+  const d=mk("circle",{class:"d"+(ev.length?"":" z"),cx:x,cy:y,r:5,tabindex:0,role:"button","aria-label":c});
+  const l=mk("text",{class:"lb",x:x,y:y+13,"text-anchor":"middle"});l.textContent=c;
+  const go=()=>{const o=$("#mapout");o.textContent="";o.append(h("h3","",c));
+   if(!ev.length)o.append(h("p","mu","لا أحداث مسجلة لهذه المدينة بعد."));
+   ev.forEach(e=>{const q=h("div","card");q.append(h("h3","",e[3]+" ("+e[0]+")"),h("p","",e[4]));o.append(q)})};
+  d.onclick=go;d.onkeydown=e=>{if(e.key==="Enter")go()};s.append(d,l)}})();
+
+// الخط الزمني
+EV.forEach(e=>{const d=h("div","ev");d.append(h("span","y",e[0]),h("h3","",e[3]),h("p","",e[4]));$("#tl").append(d)});
+// العلم: اضغط على لون أو سهم
+const FI={
+g:["#0f6b3f","#fff","الأخضر","الخلافة الراشدة","أخذته الراية السورية من ألوان راية الثورة العربية الكبرى عام 1916، حيث يشير الأخضر إلى الخلفاء الراشدين، وبعضهم يربطه بالدولة الفاطمية."],
+w:["#ffffff","#111","الأبيض","الدولة الأموية وعاصمتها دمشق","اتخذت سوريا الأبيض إشارة إلى الدولة الأموية التي كانت دمشق عاصمتها. ويُقرأ كذلك رمزاً لمستقبل مشرق وسلام."],
+b:["#111111","#ffd23f","الأسود","الدولة العباسية","يشير الأسود تاريخياً إلى الدولة العباسية، ويقرؤه كثيرون رمزاً للماضي المظلم والقهر الذي تجاوزه السوريون."],
+r:["#d62027","#fff","النجوم الحمراء الثلاث","دم التضحيات من أجل الحرية","اللون الأحمر في الراية العربية الأولى يشير إلى الهاشميين، وفي المعنى الشعبي هو دم المضحّين من أجل الحرية. وفي تصميم 1932 مثّلت النجوم الثلاث مناطق حلب ودمشق ودير الزور."]};
+function pick(k){const [c,f,t,sym,why]=FI[k],o=$("#fi");o.textContent="";const d=h("div","fd"),s=h("div","sw",t);s.style.background=c;s.style.color=f;
+ const a=h("p","","الرمز: "+sym),b=h("p","","لماذا؟ "+why);d.append(s,a,b);o.append(d)}
+(()=>{let m='<defs><polygon id="fs" points="0,-12 2.7,-3.7 11.4,-3.7 4.4,1.4 7.1,9.7 0,4.6 -7.1,9.7 -4.4,1.4 -11.4,-3.7 -2.7,-3.7"/></defs><rect x="6" y="26" width="168" height="128" rx="4" fill="none" stroke="#e0b94f" stroke-width="2"/>';
+ [["g",30,"#0f6b3f"],["w",70,"#fff"],["b",110,"#111"]].forEach(([k,y,c])=>m+='<rect data-k="'+k+'" x="10" y="'+y+'" width="160" height="40" fill="'+c+'"/>');
+ [50,90,130].forEach(x=>m+='<use data-k="r" href="#fs" fill="#d62027" transform="translate('+x+' 90) scale(.8)"/>');
+ [["g",50,50,160,"#0f6b3f","#fff","الأخضر"],["w",76,76,160,"#fff","#111","الأبيض"],["r",104,98,143,"#d62027","#fff","النجوم الحمراء"],["b",130,130,160,"#111","#ffd23f","الأسود"]]
+ .forEach(([k,py,ty,tx,bg,fg,t])=>{m+='<g data-k="'+k+'"><line x1="206" y1="'+py+'" x2="'+(tx+8)+'" y2="'+ty+'" stroke="#111" stroke-width="4"/><line x1="206" y1="'+py+'" x2="'+(tx+8)+'" y2="'+ty+'" stroke="#ffd23f" stroke-width="2"/><polygon points="'+tx+','+ty+' '+(tx+10)+','+(ty-5)+' '+(tx+10)+','+(ty+5)+'" fill="#ffd23f" stroke="#111"/>'
+  +'<rect x="206" y="'+(py-11)+'" width="90" height="22" rx="11" fill="'+bg+'" stroke="#e0b94f" stroke-width="1.5"/><text x="251" y="'+(py+4)+'" text-anchor="middle" font-size="11" font-weight="700" font-family="Cairo,sans-serif" fill="'+fg+'">'+t+'</text></g>'});
+ const v=$("#fsv");v.innerHTML=m;v.querySelectorAll("[data-k]").forEach(e=>{e.style.cursor="pointer";e.onclick=()=>pick(e.dataset.k)});
+ $("#fi").append(h("p","mu","اضغط على أي لون أو سهم لتعرف رمزه ولماذا اختير."))})();
+
+// الألعاب
+const Q=[
+["في أي مدينة انطلقت شرارة الاحتجاجات عام 2011؟",["حلب","درعا","اللاذقية"],1],
+["متى سقط نظام الأسد؟",["8 كانون الأول 2024","27 تشرين الثاني 2024","15 آذار 2011"],0],
+["ما اسم العملية التي انطلقت من إدلب في تشرين الثاني 2024؟",["ردع العدوان","درع الفرات","غصن الزيتون"],0],
+["أي مدينة سبقت حمص في التحرير؟",["حماة","الرقة","درعا"],0],
+["أول مدينة كبرى دخلتها القوات في عملية 2024؟",["دمشق","حلب","حمص"],1],
+["في أي عام وقع هجوم الغوطة الكيماوي؟",["2011","2013","2016"],1],
+["كم عدد ألوان علم الاستقلال (بدون النجوم)؟",["اثنان","ثلاثة","أربعة"],1],
+["كم محافظة في سوريا؟",["10","12","14"],2]];
+let G;
+function hub(){const z=$("#pl");z.textContent="";
+ [["quiz","🧠 أسئلة عامة"],["order","⏳ أيهما حدث أولاً؟"],["city","📍 في أي مدينة؟"],["daily","🌟 سؤال اليوم (+20 نقطة)"]].forEach(([m,t])=>{const b=h("button","opt",t);b.onclick=()=>start(m);z.append(b)})}
+function start(m){G={m,i:0,s:0,n:m==="daily"?1:5,pool:shuf(Q)};next()}
+function mkq(m){
+ if(m==="quiz"||m==="daily"){const q=m==="daily"?Q[Math.floor(Date.now()/864e5)%Q.length]:G.pool[G.i];return{t:q[0],o:q[1],a:q[2]}}
+ if(m==="order"){let a,b;do{a=EV[rnd(EV.length)];b=EV[rnd(EV.length)]}while(key(a)===key(b));const o=shuf([a,b]);return{t:"أيهما حدث أولاً؟",o:o.map(x=>x[3]),a:key(o[0])<key(o[1])?0:1}}
+ const e=shuf(EV.filter(x=>x[5]))[0],o=shuf([e[5],...shuf(Object.keys(CITY).filter(c=>c!==e[5])).slice(0,2)]);
+ return{t:"في أي مدينة حدث: "+e[3]+"؟",o,a:o.indexOf(e[5])}}
+function next(){const z=$("#pl");z.textContent="";
+ if(G.i>=G.n){const g=G.s*10+(G.m==="daily"?10:0);S.xp+=g;saveS();stat();
+  const a=h("button","btn","العب مرة ثانية"),b=h("button","opt","القائمة");a.onclick=()=>start(G.m);b.onclick=hub;
+  z.append(h("h3","","نتيجتك: "+G.s+" من "+G.n),h("p","mu","كسبت "+g+" نقطة"),a,b);return}
+ const q=mkq(G.m);z.append(h("h3","",(G.i+1)+". "+q.t));
+ q.o.forEach((x,i)=>{const b=h("button","opt",x);
+  b.onclick=()=>{z.querySelectorAll(".opt").forEach((y,j)=>{y.disabled=true;if(j===q.a)y.classList.add("ok")});
+   if(i===q.a)G.s++;else b.classList.add("no");G.i++;const n=h("button","btn","التالي");n.onclick=next;z.append(n)};z.append(b)})}
+hub();stat();
+
+// الذاكرة (على الجهاز فقط)
+let MEM=[];try{MEM=JSON.parse(localStorage.getItem("mem")||"[]")}catch(e){}
+const saveM=()=>{try{localStorage.setItem("mem",JSON.stringify(MEM))}catch(e){}};
+function drawMem(){const l=$("#ml");l.textContent="";
+ MEM.forEach((m,i)=>{const c=h("div","card"),x=h("button","x","×");x.setAttribute("aria-label","حذف");x.onclick=()=>{MEM.splice(i,1);saveM();drawMem()};c.append(x,h("h3","",m.n||"بدون اسم"),h("p","",m.t));l.append(c)});
+ if(!MEM.length)l.append(h("p","mu","لا توجد قصص بعد. ابدأ بكتابة أول قصة."))}
+$("#ms").onclick=()=>{const t=$("#mt").value.trim();if(!t)return;MEM.unshift({n:$("#mn").value.trim(),t});saveM();$("#mt").value="";$("#mn").value="";drawMem()};
+drawMem();
+
+// للصغار
+[["ما هي الثورة؟","عندما يطلب عدد كبير من الناس معاً الحرية والعدل والكرامة، ويريدون أن يعيشوا حياة أفضل."],
+["لماذا نحتفل في 8 كانون الأول؟","لأنه اليوم الذي انتهى فيه حكم نظام الأسد، وبدأت سوريا فصلاً جديداً."],
+["ماذا نتعلم من القصة؟","أن الصبر والتعاون والأمل يصنعون التغيير، وأن لكل إنسان كرامة وحقاً في الأمان."],
+["ماذا نفعل نحن؟","نتعلم تاريخ بلدنا، ونحترم بعضنا، ونبني سوريا بالعلم والمحبة."]]
+.forEach(([a,b])=>{const c=h("div","card");c.append(h("h3","",a),h("p","",b));$("#kd").append(c)});
+
+// المساعد: بحث داخل قاعدة معلومات التطبيق (بدون ذكاء اصطناعي خارجي)
+const KB=[
+["ثورة سورية بدأت 2011 درعا حرية كرامة انطلاق شرارة","انطلقت الثورة السورية في آذار 2011 بمظاهرات سلمية تطالب بالحرية والكرامة، وكانت درعا شرارتها."],
+["8 كانون الأول تحرير سقوط الأسد دمشق عيد","في 8 كانون الأول 2024 سقط نظام بشار الأسد ودخلت القوات دمشق، ويُحتفل به كعيد تحرير سوريا."],
+["ردع العدوان عملية إدلب","«ردع العدوان» اسم العملية التي انطلقت من ريف إدلب في 27 تشرين الثاني 2024 ووصلت إلى دمشق خلال نحو 11 يوماً."],
+["علم نجوم الاستقلال ثلاث ألوان","علم الاستقلال: أخضر وأبيض وأسود مع ثلاث نجوم حمراء، وقد اعتُمد علماً لسوريا بعد التحرير."],
+["دمشق عاصمة قديمة أقدم مدينة","دمشق عاصمة سوريا، وتُعدّ من أقدم المدن المأهولة باستمرار في العالم."],
+["حلب قلعة أسواق","حلب من أكبر مدن سوريا وأعرقها، وفيها قلعة حلب والأسواق القديمة."],
+["أوغاريت أبجدية اللاذقية","في أوغاريت قرب اللاذقية ظهرت واحدة من أقدم الأبجديات المعروفة في التاريخ."],
+["تدمر زنوبيا آثار","تدمر مدينة أثرية في البادية السورية اشتهرت بملكتها زنوبيا وآثارها الرومانية."],
+["الشرع رئيس انتقالية","أُعلن أحمد الشرع رئيساً للمرحلة الانتقالية في 29 كانون الثاني 2025."],
+["عدد محافظات","تتألف سوريا من 14 محافظة."],
+["الفرات نهر","نهر الفرات يعبر شمال سوريا وشرقها، ويمر قرب الرقة ودير الزور."]];
+const norm=s=>s.replace(/[\u064B-\u0652ـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه");
+const STOP=["متي","ماذا","هو","هي","من","في","علي","عن","ما","كيف","لماذا","اين","ان","الي"];
+const wd=s=>norm(s).split(/[^\u0621-\u064A0-9]+/).map(w=>w.replace(/^ال/,"")).filter(w=>(w.length>1||/\d/.test(w))&&!STOP.includes(w));
+const DOCS=KB.map(([k,a])=>({a,w:wd(k+" "+a)})).concat(EV.map(e=>({a:e[3]+" ("+e[0]+"): "+e[4],w:wd(e[3]+" "+e[4]+" "+e[0]+" "+e[5])})));
+const local=q=>{const qw=wd(q),r=DOCS.map(d=>({a:d.a,s:qw.filter(w=>d.w.includes(w)).length})).filter(x=>x.s>0).sort((x,y)=>y.s-x.s).slice(0,2);
+ return r.length?r.map(x=>x.a).join("\n\n"):"ما لقيت جواباً في قاعدة المعلومات. جرّب كلمات مثل: درعا، حلب، 8 كانون الأول، ردع العدوان، العلم."};
+const SYS="أنت مساعد داخل تطبيق عن سوريا وثورتها وتاريخها وحضارتها وعلمها ورموزها وآثارها. أجب بالعربية بلغة بسيطة ومختصرة. إذا أُرسلت صورة فاشرح ما فيها إن كانت متعلقة بسوريا (أثر أو معلم أو علم أو وثيقة أو قطعة تاريخية)، وقل بصراحة إن لم تكن متأكداً. إن لم يكن السؤال أو الصورة متعلقاً بسوريا فاعتذر بلطف واقترح سؤالاً عن سوريا. لا تخترع تواريخ أو أرقاماً أو أسماء. لا تحدد هوية أشخاص من وجوههم في الصور.";
+let SMP=null,IMGOK=false,IMG=null,IMGD="",H=[],busy=false;
+const cs=()=>{$("#chat").scrollTop=1e6};
+const msg=(c,t,img)=>{const d=h("div","msg "+c);if(img){const i=h("img");i.src=img;d.append(i)}d.append(document.createTextNode(t));$("#chat").append(d);cs();return d};
+const modeText=()=>{$("#amode").textContent=SMP?"🟢 ذكاء اصطناعي (يحتاج إنترنت)":"⚪ بحث محلي بدون إنترنت";$("#at").style.display=IMGOK?"":"none"};
+(async()=>{try{if(window.claude&&claude.use){const s=await claude.use("sample");if(s){SMP=s;try{const l=await s.limits();IMGOK=!!(l&&l.images)}catch(e){}}}}catch(e){}modeText()})();
+async function shrink(f){try{const b=await createImageBitmap(f),k=Math.min(1,1280/Math.max(b.width,b.height)),c=document.createElement("canvas");c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext("2d").drawImage(b,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,"image/jpeg",.85))}catch(e){return f}}
+function pvShow(){const p=$("#pv");p.textContent="";if(IMGD){const i=h("img"),x=h("button","x","×");i.src=IMGD;x.setAttribute("aria-label","إزالة الصورة");x.onclick=()=>{IMG=null;IMGD="";pvShow()};p.append(i,x)}}
+$("#at").onclick=()=>$("#imgf").click();
+$("#imgf").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;IMG=await shrink(f);const r=new FileReader();r.onload=()=>{IMGD=r.result;pvShow()};r.readAsDataURL(IMG)};
+$("#q").oninput=e=>{e.target.style.height="auto";e.target.style.height=Math.min(e.target.scrollHeight,110)+"px"};
+async function send(){
+ let q=$("#q").value.trim();if(busy||(!q&&!IMG))return;
+ if(!q)q="ما هذا؟ اشرح لي ما في الصورة وعلاقته بسوريا.";
+ const img=IMG,imgd=IMGD;IMG=null;IMGD="";pvShow();$("#q").value="";$("#q").style.height="";
+ msg("me",q,imgd);const out=msg("ai","جارٍ التفكير...");busy=true;
+ if(SMP){
+  try{const ctx=H.slice(-8).join("\n"),o={cache:false,onText:({text})=>{out.textContent=text;cs()}};if(img)o.images=[img];
+   const r=await SMP(SYS+"\n\n"+ctx+(ctx?"\n":"")+"السائل: "+q+(img?" (مرفقة صورة)":"")+"\nالمساعد:",o);
+   out.textContent=r.text;H.push("السائل: "+q,"المساعد: "+r.text)
+  }catch(e){const c=e&&e.code;
+   if(c==="not_granted"){SMP=null;IMGOK=false;modeText();out.textContent="لم تتم الموافقة على الذكاء الاصطناعي، فسأجيب من قاعدة المعلومات.\n\n"+(img?"(الصور تحتاج الذكاء الاصطناعي)":local(q))}
+   else if(c==="rate_limited")out.textContent="كثرت الأسئلة، انتظر قليلاً ثم أعد المحاولة.";
+   else out.textContent="تعذر الاتصال بالذكاء الاصطناعي. تحقق من الإنترنت.\n\n"+(img?"":local(q))}
+ }else out.textContent=img?"تحليل الصور يحتاج الذكاء الاصطناعي والإنترنت. افتح التطبيق من حساب Claude وأنت متصل.":local(q);
+ busy=false;cs()}
+$("#go").onclick=send;
+msg("ai","أهلاً! اسألني عن تاريخ سوريا وثورتها وعلمها وآثارها وحضارتها. وإذا كان الذكاء الاصطناعي متاحاً تقدر ترفق صورة لأي أثر أو علم أو وثيقة وأشرحها لك.");
+const sg=h("div");["متى سقط نظام الأسد؟","ماذا حدث في درعا؟","ما معنى ألوان العلم؟","حدثني عن تدمر","ما هي ردع العدوان؟"].forEach(t=>{const b=h("button","sg",t);b.onclick=()=>{$("#q").value=t;send()};sg.append(b)});$("#chat").append(sg);
+(()=>{let seen=0;try{seen=localStorage.getItem("ovd")}catch(e){}if(seen)return;const o=$("#ov");o.hidden=false;
+ const done=()=>{o.hidden=true;try{localStorage.setItem("ovd","1")}catch(e){}};
+ $("#ovok").onclick=()=>{done();location.hash="ai";$("#imgf").click()};$("#ovno").onclick=done})();
+if("serviceWorker" in navigator)addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})});
+</script>
+</body>
+</html>
